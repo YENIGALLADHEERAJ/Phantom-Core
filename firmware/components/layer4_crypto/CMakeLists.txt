@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "layer4_crypto.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_log
+        cryptoauthlib
+)
