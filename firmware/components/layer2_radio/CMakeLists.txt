@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "layer2_radio.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_log
+        freertos
+        nimble
+        layer4_crypto
+)

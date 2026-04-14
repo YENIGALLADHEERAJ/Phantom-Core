@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "main.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        layer1_power
+        layer2_radio
+        layer3_sensors
+        layer4_crypto
+        layer5_tamper
+        layer6_isolation
+        layer7_cloud
+        esp_log
+        freertos
+)

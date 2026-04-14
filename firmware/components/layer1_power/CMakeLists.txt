@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "layer1_power.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_adc
+        esp_log
+        esp_sleep
+)

@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "layer3_sensors.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_log
+        freertos
+        layer4_crypto
+)

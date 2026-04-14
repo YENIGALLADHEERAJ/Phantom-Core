@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "layer5_tamper.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_log
+        esp_timer
+        freertos
+        layer2_radio
+        layer3_sensors
+        layer4_crypto
+)

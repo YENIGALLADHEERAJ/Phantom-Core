@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "layer6_isolation.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_log
+        esp_efuse
+        freertos
+        layer3_sensors
+)

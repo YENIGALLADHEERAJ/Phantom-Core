@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "layer7_cloud.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        esp_log
+        freertos
+        layer2_radio
+        layer3_sensors
+        layer4_crypto
+)
